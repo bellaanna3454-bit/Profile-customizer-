@@ -1,5 +1,81 @@
-Goddess Bella w
-Elegance • Mystery • Luxury
-Welcome to my world
-Customize Profile
-Profile preview only - not connected to X.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Goddess Bella</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="profile">
+
+    <div class="banner">
+      <img src="images/IMG_0728.jpeg" alt="Goddess Bella banner">
+    </div>
+
+    <section class="profile-content">
+
+      <img
+        class="profile-picture"
+        src="images/IMG_0729.jpeg"
+        alt="Goddess Bella"
+      >
+
+      <h1>Goddess Bella</h1>
+
+      <p class="motto">Elegance • Mystery • Luxury</p>
+
+      <p class="welcome">Welcome to my world</p>
+
+      <div class="buttons">
+        <a href="#" class="profile-button">Signal</a>
+        <a href="#" class="profile-button">Throne</a>
+      </div>
+
+      <p class="footer">A world of elegance and mystery.</p>
+
+    </section>
+
+    <section class="customizer">
+      <h2>Customize Profile</h2>
+
+      <label for="color">Choose accent colour</label>
+      <input type="color" id="color" value="#c9a4e8">
+
+      <label for="font">Choose font</label>
+      <select id="font">
+        <option value="Georgia">Elegant</option>
+        <option value="Arial">Modern</option>
+        <option value="serif">Classic</option>
+      </select>
+
+      <button id="glow">Toggle Glow</button>
+    </section>
+
+  </main>
+
+  <script>
+    const color = document.getElementById("color");
+    const font = document.getElementById("font");
+    const glow = document.getElementById("glow");
+
+    color.addEventListener("input", function() {
+      document.documentElement.style.setProperty(
+        "--accent", color.value
+      );
+    });
+
+    font.addEventListener("change", function() {
+      document.body.style.fontFamily = font.value;
+    });
+
+    glow.addEventListener("click", function() {
+      document.querySelector(".profile").classList.toggle("glowing");
+    });
+  </script>
+
+</body>
+</html>
