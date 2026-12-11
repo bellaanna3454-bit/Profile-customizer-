@@ -4,56 +4,76 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#120b10">
   <title>Goddess Bella</title>
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <main class="profile">
+  <main class="website">
 
-    <div class="banner">
-      <img src="images/IMG_0728.jpeg" alt="Goddess Bella banner">
-    </div>
+    <header class="top-bar">
+      <a href="#" class="brand">GB<span>.</span></a>
+      <span class="status">PERSONAL PROFILE</span>
+    </header>
 
-    <section class="profile-content">
-
-      <img
-        class="profile-picture"
-        src="images/IMG_0729.jpeg"
-        alt="Goddess Bella"
-      >
-
-      <h1>Goddess Bella</h1>
-
-      <p class="motto">Elegance • Mystery • Luxury</p>
-
-      <p class="welcome">Welcome to my world</p>
-
-      <div class="buttons">
-        <a href="#" class="profile-button">Signal</a>
-        <a href="#" class="profile-button">Throne</a>
+    <section class="hero">
+      <div class="banner">
+        <img src="images/IMG_0728.jpeg" alt="Goddess Bella banner">
       </div>
 
-      <p class="footer">A world of elegance and mystery.</p>
+      <div class="profile">
+        <img
+          class="profile-picture"
+          src="images/IMG_0729.jpeg"
+          alt="Goddess Bella"
+        >
 
+        <p class="eyebrow">WELCOME TO MY SPACE</p>
+        <h1>Goddess Bella</h1>
+
+        <p class="bio">
+          A personal space for my world, my interests and everything I choose to share.
+        </p>
+
+        <div class="social-links">
+          <a href="#" class="social-button">Signal <span>↗</span></a>
+          <a href="#" class="social-button">Throne <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about">
+      <p class="section-label">01 / ABOUT</p>
+      <h2>A little introduction.</h2>
+      <p>
+        Welcome to my corner of the internet.
+        Explore my links and discover more about me.
+      </p>
     </section>
 
     <section class="customizer">
-      <h2>Customize Profile</h2>
+      <p class="section-label">02 / PERSONALIZE</p>
+      <h2>Make it yours.</h2>
 
-      <label for="color">Choose accent colour</label>
-      <input type="color" id="color" value="#c9a4e8">
+      <label for="color">Accent colour</label>
+      <input type="color" id="color" value="#c58a9e">
 
-      <label for="font">Choose font</label>
+      <label for="font">Typography</label>
       <select id="font">
         <option value="Georgia">Elegant</option>
         <option value="Arial">Modern</option>
         <option value="serif">Classic</option>
       </select>
 
-      <button id="glow">Toggle Glow</button>
+      <button id="glow" type="button">Toggle glow effect</button>
     </section>
+
+    <footer>
+      <p>GODDESS BELLA © 2026</p>
+      <p>Made with personality.</p>
+    </footer>
 
   </main>
 
@@ -62,20 +82,25 @@
     const font = document.getElementById("font");
     const glow = document.getElementById("glow");
 
-    color.addEventListener("input", function() {
+    color.addEventListener("input", () => {
       document.documentElement.style.setProperty(
-        "--accent", color.value
+        "--accent",
+        color.value
       );
     });
 
-    font.addEventListener("change", function() {
+    font.addEventListener("change", () => {
       document.body.style.fontFamily = font.value;
     });
 
-    glow.addEventListener("click", function() {
-      document.querySelector(".profile").classList.toggle("glowing");
+    glow.addEventListener("click", () => {
+      document.querySelector(".website").classList.toggle("glowing");
     });
   </script>
 
 </body>
 </html>
+
+
+
+    
