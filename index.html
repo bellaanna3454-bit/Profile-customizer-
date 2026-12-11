@@ -2,102 +2,237 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#120b10">
-  <title>Goddess Bella</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Goddess Bella's Puppy</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #080609;
+    color: #fff0f7;
+}
+
+.container {
+    max-width: 480px;
+    margin: auto;
+    padding: 25px 18px;
+    text-align: center;
+}
+
+h1 {
+    color: #ff65b5;
+    font-size: 30px;
+    text-shadow: 0 0 15px #e60075;
+}
+
+.subtitle {
+    color: #d5a7bd;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.banner {
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-top: 20px;
+    border: 1px solid #79204b;
+}
+
+.card {
+    background: linear-gradient(145deg, #210b19, #100810);
+    border: 1px solid #6c1744;
+    border-radius: 18px;
+    padding: 20px;
+    margin-top: 23px;
+    box-shadow: 0 0 20px #a6005030;
+}
+
+.card h2 {
+    color: #ff70bb;
+    font-size: 19px;
+}
+
+.profile-banner {
+    width: 100%;
+    height: 115px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.avatar {
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #ff65b5;
+    margin-top: -43px;
+    position: relative;
+}
+
+.profile-name {
+    font-weight: bold;
+    font-size: 19px;
+    margin-top: 10px;
+    color: #fff;
+}
+
+.username {
+    color: #b99aaa;
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+.owned {
+    display: inline-block;
+    background: #55102f;
+    color: #ff8ac6;
+    padding: 7px 18px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 13px;
+    border: 1px solid #a52a65;
+}
+
+.number {
+    color: #ff65b5;
+    font-weight: bold;
+}
+
+button {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #ff80c0;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #9c1457, #e52c8c);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 20px;
+    cursor: pointer;
+    box-shadow: 0 0 18px #e6007560;
+}
+
+button:hover {
+    box-shadow: 0 0 28px #ff399c;
+}
+
+.notice {
+    font-size: 12px;
+    color: #c9a2b6;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+footer {
+    font-size: 12px;
+    color: #987185;
+    margin-top: 30px;
+    padding-bottom: 20px;
+}
+</style>
 </head>
 
 <body>
 
-  <main class="website">
+<div class="container">
 
-    <header class="top-bar">
-      <a href="#" class="brand">GB<span>.</span></a>
-      <span class="status">PERSONAL PROFILE</span>
-    </header>
+<h1>Goddess Bella's Puppy</h1>
 
-    <section class="hero">
-      <div class="banner">
-        <img src="images/7042C8C2-3DBC-4A36-99FE-111900098391.png" alt="Goddess Bella Christmas banner">
-      </div>
+<p class="subtitle">
+Welcome to the Puppy Club.<br>
+Ready to claim your place? Preview your new profile identity,
+review the changes, and approve them through X to complete
+your participation.
+</p>
 
-      <div class="profile">
-        <img
-          class="profile-picture"
-          src="images/IMG_0729.jpeg"
-          alt="Goddess Bella"
-        >
+<img class="banner"
+src="images/IMG_0729.jpeg"
+alt="Campaign banner">
 
-        <p class="eyebrow">WELCOME TO MY SPACE</p>
-        <h1>Goddess Bella</h1>
+<div class="card">
 
-        <p class="bio">
-          A personal space for my world, my interests and everything I choose to share.
-        </p>
+<h2>AFTER YOU APPROVE, YOUR PROFILE WILL LOOK LIKE THIS</h2>
 
-        <div class="social-links">
-          <a href="#" class="social-button">Signal <span>↗</span></a>
-          <a href="#" class="social-button">Throne <span>↗</span></a>
-        </div>
-      </div>
-    </section>
+<img class="profile-banner"
+src="images/IMG_0729.jpeg"
+alt="Profile banner">
 
-    <section class="about">
-      <p class="section-label">01 / ABOUT</p>
-      <h2>A little introduction.</h2>
-      <p>
-        Welcome to my corner of the internet.
-        Explore my links and discover more about me.
-      </p>
-    </section>
+<img class="avatar"
+src="images/IMG_0728.jpeg"
+alt="Profile picture">
 
-    <section class="customizer">
-      <p class="section-label">02 / PERSONALIZE</p>
-      <h2>Make it yours.</h2>
+<div class="profile-name" id="displayName">
+Goddess Bella's Puppy
+</div>
 
-      <label for="color">Accent colour</label>
-      <input type="color" id="color" value="#c58a9e">
+<div class="username">
+Your original @username stays unchanged
+</div>
 
-      <label for="font">Typography</label>
-      <select id="font">
-        <option value="Georgia">Elegant</option>
-        <option value="Arial">Modern</option>
-        <option value="serif">Classic</option>
-      </select>
+<div class="owned">OWNED</div>
 
-      <button id="glow" type="button">Toggle glow effect</button>
-    </section>
+<p class="subtitle">
+Your assigned number:
+<span class="number" id="puppyNumber">----</span>
+</p>
 
-    <footer>
-      <p>GODDESS BELLA © 2026</p>
-      <p>Made with personality.</p>
-    </footer>
+</div>
 
-  </main>
+<div class="card">
 
-  <script>
-    const color = document.getElementById("color");
-    const font = document.getElementById("font");
-    const glow = document.getElementById("glow");
+<h2>Become Goddess Bella's Puppy</h2>
 
-    color.addEventListener("input", () => {
-      document.documentElement.style.setProperty("--accent", color.value);
-    });
+<p class="subtitle">
+Authorizing will request permission to update your
+X display name, bio, profile picture and banner.
+</p>
 
-    font.addEventListener("change", () => {
-      document.body.style.fontFamily = font.value;
-    });
+<p class="notice">
+Nothing changes until you approve access on
+X's official permission screen.
+</p>
 
-    glow.addEventListener("click", () => {
-      document.querySelector(".website").classList.toggle("glowing");
-    });
-  </script>
+<button onclick="authorize()">
+Authorize with X
+</button>
+
+<p class="notice">
+You can review the requested permissions before approving.
+</p>
+
+</div>
+
+<footer>
+Goddess Bella's Puppy © 2026
+</footer>
+
+</div>
+
+<script>
+const number = Math.floor(1000 + Math.random() * 9000);
+
+document.getElementById("puppyNumber").textContent = number;
+
+document.getElementById("displayName").textContent =
+"Goddess Bella's Puppy #" + number;
+
+function authorize() {
+    alert(
+        "X authorization has not been connected yet. " +
+        "Please check back when the official integration is ready."
+    );
+}
+</script>
 
 </body>
 </html>
 
-
-  
-      
